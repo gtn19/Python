@@ -1,3 +1,5 @@
+#de 1 a 3
+
 store = ""
 list = ["ab",1,1.5,"ab",True]
 
@@ -6,7 +8,12 @@ list[0] = list[len(list)-1]
 list[len(list)-1] = store
 print(list)
 
-print(list[len(list)//2])
+print(list[len(list)//2 ])
+
+print(list[len(list)//2 ], list[len(list)//2 +1])
+
+
+# de 4 a 8
 
 list2 = []
 i=0
@@ -15,12 +22,9 @@ while i<=10:
     i+=1
 print(list2)
 
-letters = "abcdefghijklmnopqrstuvwxyz"
 list3 = []
-i=0
-while i<len(letters):
-    list3.append(letters[i])
-    i+=1
+for i in range(26):
+    list3.append(chr(i+ord('a')))
 print(list3)
 
 letters = "acdef"

@@ -1,2 +1,4 @@
-for i in range(95):
-    print(chr(i+32))
+list3 = []
+for i in range(26):
+    list3.append(chr(i+ord('a')).upper())
+print(list3)
