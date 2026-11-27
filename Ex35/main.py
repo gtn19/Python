@@ -1,2 +1,5 @@
-for i in range(30):
-    print('XO'*15)
+for i in range(50):
+    if i % 2 == 0:
+        print('X O '*25)
+    else:
+        print('O X '*25)
